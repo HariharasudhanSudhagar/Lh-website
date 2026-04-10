@@ -1,0 +1,61 @@
+.contact {
+  background: #f8fafc;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contact h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.contact-subtitle {
+  color: #475569;
+  margin-bottom: 25px;
+}
+
+/* EMAIL */
+.contact-info a {
+  color: #0f172a;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* BUTTON */
+.contact-actions {
+  margin: 30px 0;
+}
+
+.primary-btn {
+  background: #0f172a;
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.contact-footer {
+  margin-top: 40px;
+}
+
+.attribution {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.copyright {
+  font-size: 12px;
+  color: #94a3b8;
+}
